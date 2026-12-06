@@ -1,5 +1,4 @@
-# AMP model evaluation: public reproducibility companion (v2.2)
-
+# AMP model evaluation
 This sequence-free release accompanies a study of chemistry-informed peptide discovery. It contains the archived final MIC classifier architecture, final hyperparameters, aggregate model evaluation data, figure-reproduction code, source code for the archived toxicity classifiers, and a separately labeled reconstruction of the documented LSTM generator. All files are in English. No new model fitting or performance optimization was performed to obtain the reported classifier results. The generator implementation was smoke-tested separately, not used to recompute those results.
 
 ## Quick start
