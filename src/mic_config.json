@@ -1,0 +1,86 @@
+{
+  "architecture": {
+    "d_model": 128,
+    "ff": 1024,
+    "heads": 8,
+    "blocks": 4,
+    "dropout": 0.1,
+    "pool": "mean"
+  },
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 120,
+  "early_stopping_patience": 18,
+  "loss": "BCEWithLogitsLoss",
+  "seeds": [
+    42,
+    999,
+    1729,
+    2026,
+    3407
+  ],
+  "ensemble": "arithmetic mean of sigmoid probabilities",
+  "models": {
+    "50": {
+      "cutoff": 0.5,
+      "training_n": 2162,
+      "positive_n": 635,
+      "negative_n": 1527,
+      "training_mode": "fixed_epochs",
+      "epochs_by_seed": {
+        "42": 14,
+        "999": 14,
+        "1729": 14,
+        "2026": 14,
+        "3407": 14
+      },
+      "class_alpha": 0.0
+    },
+    "16": {
+      "cutoff": 0.5,
+      "training_n": 942,
+      "positive_n": 490,
+      "negative_n": 452,
+      "training_mode": "validation_checkpoint",
+      "epochs_by_seed": {
+        "42": 21,
+        "999": 5,
+        "1729": 4,
+        "2026": 25,
+        "3407": 21
+      },
+      "class_alpha": 0.0
+    },
+    "8": {
+      "cutoff": 0.375,
+      "training_n": 1462,
+      "positive_n": 349,
+      "negative_n": 1113,
+      "training_mode": "fixed_epochs",
+      "epochs_by_seed": {
+        "42": 18,
+        "999": 18,
+        "1729": 18,
+        "2026": 18,
+        "3407": 18
+      },
+      "class_alpha": 0.0
+    },
+    "4": {
+      "cutoff": 0.5,
+      "training_n": 941,
+      "positive_n": 205,
+      "negative_n": 736,
+      "training_mode": "validation_checkpoint",
+      "epochs_by_seed": {
+        "42": 21,
+        "999": 33,
+        "1729": 21,
+        "2026": 47,
+        "3407": 33
+      },
+      "class_alpha": 0.0
+    }
+  }
+}

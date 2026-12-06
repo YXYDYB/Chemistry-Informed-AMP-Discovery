@@ -1,0 +1,13 @@
+model,split,n,positive,negative
+MIC50,train,2162,635,1527
+MIC16,train,942,490,452
+MIC8,train,1462,349,1113
+MIC4,train,941,205,736
+MIC50,val,192,80,112
+MIC16,val,182,63,119
+MIC8,val,161,44,117
+MIC4,val,143,26,117
+MIC50,test,185,76,109
+MIC16,test,178,59,119
+MIC8,test,162,43,119
+MIC4,test,147,26,121

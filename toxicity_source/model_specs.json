@@ -1,0 +1,26 @@
+{
+  "hemolysis": {
+    "architecture": "S085_plus_compact__extra_trees",
+    "feature_columns": 2129,
+    "parameters": {"n_estimators": 96, "max_features": "sqrt", "min_samples_leaf": 2},
+    "random_state": 42,
+    "outer_seed": 77,
+    "eligible_n": 5116,
+    "final_n": 4414,
+    "final_pos": 1264,
+    "final_neg": 3150,
+    "positive_label": "hemolysis ACTIVITY=1"
+  },
+  "general_toxicity": {
+    "architecture": "S018__extra_trees",
+    "feature_columns": 3834,
+    "parameters": {"n_estimators": 256, "max_features": 0.3, "min_samples_leaf": 2},
+    "random_state": 42,
+    "outer_seed": 42,
+    "eligible_n": 8805,
+    "final_n": 7641,
+    "final_pos": 3586,
+    "final_neg": 4055,
+    "positive_label": "ToxinPred 3.0 toxic peptide, train_pos"
+  }
+}

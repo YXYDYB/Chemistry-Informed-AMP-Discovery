@@ -1,0 +1,8 @@
+{
+  "implementation_status": "reconstructed_from_supporting_information_not_original_checkpoint_code",
+  "architecture": {"embedding_dim": 128, "hidden_dim": 512, "num_layers": 1, "vocab_size": 24},
+  "prior": {"epochs": 100, "batch_size": 256, "learning_rate": 0.0001, "optimizer": "Adam", "historical_corpus_size": 958},
+  "agent": {"rounds": 500, "batch_size": 256, "learning_rate": 0.0001, "optimizer": "Adam", "sigma": 60.0},
+  "design": {"min_length": 9, "max_length": 12, "cysteine_count": 1, "lysine_count": 0},
+  "reconstruction_defaults": {"seed": 42, "temperature": 1.0, "max_residues": 19, "dropout": 0.0, "pool_definition": "unique EOS-terminated samples collected during agent optimization"}
+}

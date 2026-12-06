@@ -1,0 +1,16 @@
+scope,split_a,split_b,exact_overlap
+MIC50,train,val,0
+MIC50,train,test,0
+MIC50,val,test,0
+MIC16,train,val,0
+MIC16,train,test,0
+MIC16,val,test,0
+MIC8,train,val,0
+MIC8,train,test,0
+MIC8,val,test,0
+MIC4,train,val,0
+MIC4,train,test,0
+MIC4,val,test,0
+cross_task_union,train,val,0
+cross_task_union,train,test,0
+cross_task_union,val,test,0

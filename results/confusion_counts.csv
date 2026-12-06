@@ -1,0 +1,15 @@
+model,protocol,split,tn,fp,fn,tp
+MIC50,frozen_combined_holdout,val,100,12,7,73
+MIC16,frozen_combined_holdout,val,104,15,10,53
+MIC8,frozen_combined_holdout,val,93,24,14,30
+MIC4,frozen_combined_holdout,val,111,6,10,16
+MIC50,frozen_combined_holdout,test,92,17,9,67
+MIC16,frozen_combined_holdout,test,99,20,12,47
+MIC8,frozen_combined_holdout,test,94,25,14,29
+MIC4,frozen_combined_holdout,test,112,9,11,15
+hemolysis,fixed_architecture_nested_oof,outer_oof,3102,237,671,1106
+hemolysis,nested_selection_oof,outer_oof,3074,265,621,1156
+hemolysis,historical_test_archive,test,262,72,10,167
+general_toxicity,fixed_architecture_nested_oof,outer_oof,3975,426,795,3609
+general_toxicity,nested_selection_oof,outer_oof,3950,451,806,3598
+general_toxicity,historical_test_archive,test,372,69,45,397
